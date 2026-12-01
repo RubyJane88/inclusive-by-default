@@ -1,6 +1,6 @@
 # Inclusive by Default
 
-**Came from the talk? Start here: [python/STARTER.md](python/STARTER.md).** It shows what to copy into your own test suite, in what order, starting with one file you can add in 15 minutes.
+**Came from the talk? Start here: [Python](python/STARTER.md) · [TypeScript](typescript/README.md).** Each shows what to copy into your own test suite, starting with one file you can add in 15 minutes.
 
 ---
 
